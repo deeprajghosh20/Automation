@@ -28,10 +28,13 @@ public class BaseTest {
         driver.get(config.getUrl());
     }
 
+
+
+    
     @AfterMethod
     public void tearDown() {
         if (driver != null) {
-            driver.close();
+            driver.quit();
         }
     }
 }
